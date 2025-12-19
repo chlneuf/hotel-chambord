@@ -1,0 +1,21 @@
+header {
+  background-color: #333;
+  color: white;
+  padding: 1rem 0;
+  text-align: center;
+}
+header {
+  background-color: #333;
+
+}
+.cercle {
+  width: 30px;              /* taille du cercle */
+  height: 30px;
+  border: 2px solid white;  /* cercle vide blanc */
+  border-radius: 50%;       /* arrondi = cercle */
+  display: flex;
+  justify-content: center;  /* centre horizontal */
+  align-items: center;      /* centre vertical */
+  font-size: 18px;          /* taille du symbole/texte */
+  color: white;             /* couleur du texte */
+}

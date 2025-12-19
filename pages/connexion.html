@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/bootstrap.css" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="icon" href="../img/logo_Hotel_Chambord-ico.png" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <title>Connexion | Hôtel Chambord</title>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="bandeau-bg-chambres"></div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="../index.html">
+        <img src="../img/logo_Hotel_Chambord-all.png" alt="Logo Hôtel Chambord" class="logo">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="chambres.html">Chambres</a></li>
+          <li class="nav-item"><a class="nav-link" href="restaurant.html">Restaurant</a></li>
+          <li class="nav-item"><a class="nav-link" href="spa.html">Spa</a></li>
+          <li class="nav-item"><a class="nav-link" href="avis.html">Avis</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+              Compte
+            </a>
+            <ul class="dropdown-menu">
+             <li><a class="dropdown-item" href="/pages/inscription.html">Inscription</a></li>
+              <li><a class="dropdown-item" href="/pages/connexion.html">Connexion</a></li>
+              <li><a class="dropdown-item" href="/pages/modification.html">Modification</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Rechercher">
+          <button class="btn" type="submit">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- FORMULAIRE CONNEXION -->
+  <main class="container d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+    <div class="col-md-6 col-lg-4 p-4 shadow login-card">
+
+      <h2 class="text-center mb-4">Connexion</h2>
+
+      <form method="post" action="#" class="needs-validation" novalidate>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Adresse email</label>
+          <input type="email" class="form-control" id="email" placeholder="exemple@mail.com" required>
+          <div class="invalid-feedback">Veuillez entrer un email valide.</div>
+        </div>
+
+        <div class="mb-3">
+          <label for="password" class="form-label">Mot de passe</label>
+          <input type="password" class="form-control" id="password"
+            placeholder="Votre mot de passe" required>
+          <div class="invalid-feedback">Veuillez entrer votre mot de passe.</div>
+        </div>
+
+        <a href="/index.html" class="btn btn-dark w-100 fw-bold">Se connecter</a>
+        
+        </button>
+
+        <div class="text-center mt-3">
+          <a href="#" class="text-decoration-none text-dark">
+            Mot de passe oublié ?
+          </a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer></footer>
+
+  <!-- JS -->
+  <script src="../js/bootstrap.js"></script>
+  <script src="../js/main.js"></script>
+
+</body>
+</html>
+

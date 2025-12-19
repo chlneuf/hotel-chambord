@@ -1,0 +1,110 @@
+header {
+  background-color: #333;
+  color: white;
+  padding: 1rem 0;
+  text-align: center;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+.logo {
+  display: block;
+  width: 150px;
+  height: auto;
+}
+/* Navbar */
+.width-800 {
+  max-width: 800px;
+}
+/* placement perso card */
+.reverse-order {
+  flex-direction: column-reverse;
+}
+
+.nav {
+  height: 100%;
+  object-fit: cover;
+}
+/* ------------------------------ */
+/* PAGE GLOBALE */
+/* ------------------------------ */
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: #fff;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h5 {
+  font-weight: 700;
+}
+
+/* ------------------------------ */
+/* HEADER */
+/* ------------------------------ */
+
+header img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-bottom: 3px solid #000;
+}
+
+/* ------------------------------ */
+/* SECTIONS */
+/* ------------------------------ */
+
+section {
+  padding: 40px 0;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+section img {
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* ------------------------------ */
+/* CAROUSEL */
+/* ------------------------------ */
+
+.carousel-inner img {
+  height: 450px;
+  object-fit: cover;
+}
+
+/* ------------------------------ */
+/* TEMOIGNAGES */
+/* ------------------------------ */
+
+.text-center img {
+  border: 4px solid #ddd;
+  box-shadow: 0 2px 7px rgba(0,0,0,0.2);
+}
+
+/* ------------------------------ */
+/* FOOTER */
+/* ------------------------------ */
+
+footer {
+  background: #f8f8f8;
+  border-top: 2px solid #000;
+}
+
+footer a {
+  text-decoration: none;
+  color: #333;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer p {
+  color: #555;
+  margin-top: 20px;
+}
+
